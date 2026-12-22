@@ -18,13 +18,13 @@ products = [
     Product(id=6, food_name="CURD RICE", price=45, quantity=30),
     Product(id=7, food_name="SOUTH INDIAN MEALS", price=100, quantity=25),
     Product(id=8, food_name="CHICKEN BIRYANI", price=150, quantity=20),
-    Product(id=9, food_name="PANEER BUTTER MASALA", price=180, quantity=15),
+    Product(id=9, food_name="PANEER BUTTERMASALA", price=180, quantity=15),
     Product(id=10, food_name="BUTTER NAAN", price=40, quantity=50),
     Product(id=11, food_name="CHAPATI", price=20, quantity=50),
     Product(id=12, food_name="ALOO PARATHA", price=60, quantity=30),
     Product(id=13, food_name="CHOLA BHATURA", price=90, quantity=20),
-    Product(id=14, food_name="VEG FRIED RICE", price=100, quantity=25),
-    Product(id=15, food_name="GULAB JAMUN", price=25, quantity=50)
+    Product(id=14, food_name="VEG FRIEDRICE", price=100, quantity=25),
+    Product(id=15, food_name="GULABJAMUN", price=25, quantity=50)
 ]
 
 @app.get("/products")
