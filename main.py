@@ -59,7 +59,7 @@ def alert_menu(id:int,alter_prod:Product):
     for i in range(len(products)):
         if products[i].id == id:
             products[i] = alter_prod
-            return "NEW FOOD ADDED TO MENU and checking for merge conflict"
+            return "NEW FOOD ADDED TO MENU"
     return "NO SUCH FOOD ID EXIST"
 
 
